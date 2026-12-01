@@ -37,4 +37,4 @@ python scrape_books.py --details    # plus stock count, UPC, category
 
 **Rules I follow:** public data only, respect the site's terms and robots.txt, no logins, paywalls or personal data.
 
-**Need data collected for your business?** Fixed price from $300. [Contact me](#)
+**Need data collected for your business?** Fixed price from $300. [Email me](mailto:johanasgerpryds@gmail.com) · +45 30 25 35 93 · Kolding, Denmark
